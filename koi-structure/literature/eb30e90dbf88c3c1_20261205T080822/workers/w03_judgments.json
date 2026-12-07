@@ -1,0 +1,33 @@
+{
+  "worker_id": "w03",
+  "judgments": [
+    {
+      "their_paper_title": "Dynamical and statistical behavior of discrete combustion waves: A theoretical and numerical study",
+      "my_paper_title": "Discrete reaction waves: Gasless combustion of solid powder mixtures",
+      "similar": true,
+      "confidence": 0.9,
+      "rationale": "Both center on a discrete relay-race combustion wave in heterogeneous media. The foreign study models a 1D disordered chain of reaction cells and states the process always occurs in relay-race mode; my paper p06 defines the same jump-hesitation relay-race mechanism (rapid burning of elemental reaction cells followed by an ignition-delay stage). The shared concrete mechanism is the discrete/relay-race wave, not mere topical overlap."
+    },
+    {
+      "their_paper_title": "Dynamical and statistical behavior of discrete combustion waves: A theoretical and numerical study",
+      "my_paper_title": "Discrete reaction waves: Gasless combustion of solid powder mixtures",
+      "similar": true,
+      "confidence": 0.9,
+      "rationale": "This duplicate record describes the same discrete 1D disordered reaction-cell model with relay-race propagation as the previous finding. It shares the concrete discrete/relay-race wave mechanism with my paper p06, which is precisely a review of discrete reaction waves and the relay-race concept."
+    },
+    {
+      "their_paper_title": "Simulation of Gasless Combustion of Mechanically Activated Solid Powder Mixtures",
+      "my_paper_title": null,
+      "similar": false,
+      "confidence": 0.62,
+      "rationale": "The foreign paper is a direct 3D microstructure-resolved simulation (mixture-structure generation, thermal-conductivity calculation, particle-level ignition with inter-particle heat exchange). Neither of my papers employs microstructure-resolved simulation: p05 is an image-processing experiment on Ti+xSi fronts and p06 is a critical review of discrete-wave experiments and models. Only the broad subject of gasless combustion of powder mixtures is shared, so no concrete solution mechanism matches."
+    },
+    {
+      "their_paper_title": "One-Dimensional Discrete Combustion Waves in Periodical and Random Systems",
+      "my_paper_title": "Discrete reaction waves: Gasless combustion of solid powder mixtures",
+      "similar": true,
+      "confidence": 0.87,
+      "rationale": "The foreign paper models a 1D discrete burn wave along periodic/disordered point heat sources, with stability loss into period-doubling and comparison to thermite data. Discrete burn-wave propagation along discrete reaction cells is the same concrete mechanism my paper p06 reviews under the heading of discrete reaction waves, including the discrete-wave combustion limit and instability; the discrete-wave formulation is the shared solution mechanism."
+    }
+  ]
+}

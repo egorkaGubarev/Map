@@ -1,0 +1,45 @@
+{
+  "worker_id": "w03",
+  "findings": [
+    {
+      "paper_title": "Dynamical and statistical properties of high-temperature self-propagating fronts: An experimental study",
+      "paper_url": "https://doi.org/10.1103/PhysRevE.79.026214",
+      "answer": "Yes, in part. This direct experimental study finds a composition range outside which no thermal front propagates, while inside it two unsteady front regimes occur alongside steady combustion, and relay-race behavior becomes more pronounced close to the combustion limit. This supports loss of steady propagation at a limit and intermittent near-limit dynamics, though the abstract does not report repeated extinction-and-reignition events.",
+      "solution_summary": "Image-processing analysis of high-temperature self-propagating fronts in Ti+xSi powder compacts, varying the molar ratio x (and hence combustion temperature) as a bifurcation parameter, with structural and statistical characterization of front dynamics near instabilities.",
+      "quotes": [
+        {
+          "text": "Outside the range x=[0.3,1.5], no thermal front is propagating while inside, three regimes are observed: steady-state combustion which is characterized by a flat front propagating at constant velocity and two unsteady regimes.",
+          "why": "Directly establishes a propagation limit (no front outside the composition range) and the existence of unsteady regimes inside it."
+        },
+        {
+          "text": "The associated dynamical behavior is a relay-race mechanism which becomes more pronounced close to the combustion limit.",
+          "why": "Shows intermittent, cell-by-cell front advance that intensifies as the propagation limit is approached."
+        },
+        {
+          "text": "the position of the front oscillates and hot spots propagate along the external border of the sample",
+          "why": "Direct experimental observation of non-steady, oscillatory front motion rather than constant-velocity self-sustained propagation."
+        }
+      ]
+    },
+    {
+      "paper_title": "Discrete reaction waves: Gasless combustion of solid powder mixtures",
+      "paper_url": "https://doi.org/10.1016/j.pecs.2007.09.002",
+      "answer": "Review-level evidence supports it: the review reports measured velocity distributions whose most probable velocity approaches zero, so the front is momentarily stationary and 'hesitates', and it identifies a combustion limit beyond which propagation is impossible. This indicates intermittent front advance and extinction at a limit, but as synthesis of prior experiments rather than a new direct observation.",
+      "solution_summary": "Critical review of experimental and theoretical work on discrete combustion waves, comparing measured combustion-velocity distributions, the two-stage relay-race mechanism, and the discrete-wave combustion limit with theoretical models.",
+      "quotes": [
+        {
+          "text": "It is important that the most prevalent velocity (UI max) approaches zero, i.e. the combustion front is momentarily stationary. It means that most of the time the reaction front hesitates!",
+          "why": "Reports experimental velocity statistics in which the front repeatedly stalls, i.e. propagation is intermittent rather than continuous."
+        },
+        {
+          "text": "This concept affirms that the process of reaction front propagation possesses a jump-hesitation (discrete) character and involves two stages: (a) rapid burning (tb ~ 10-4 s) of the specific local area (so-called elemental reaction cells), and (b) a relatively long (tind ~ 10-2 s) ignition delay stage during which the next reaction cell is preheated.",
+          "why": "Defines the alternating rapid-burn and delay stages that constitute intermittent, relay-race front propagation."
+        },
+        {
+          "text": "Another feature, which is illustrated in Fig. 20, is a combustion limit for discrete reaction waves. Propagation of the reaction becomes unstable when Win approaches 0.56, and combustion is not possible for Win > 0.6.",
+          "why": "Establishes a limit beyond which self-sustained propagation fails, the extinction boundary relevant to dynamic quenching."
+        }
+      ]
+    }
+  ]
+}

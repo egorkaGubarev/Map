@@ -1,0 +1,52 @@
+{
+  "run_id": "eb30e90dbf88c3c1_20261205T080822",
+  "query_hash": "eb30e90dbf88c3c1",
+  "question": "Is there experimental evidence for dynamic quenching?",
+  "created_at": "2026-12-05T08:08:22Z",
+  "status": "staged",
+  "count": 6,
+  "papers": [
+    {
+      "title": "Dynamical and statistical behavior of discrete combustion waves: A theoretical and numerical study",
+      "url": "https://www.zotero.org/users/22836776/items/45BECQPZ",
+      "authors": "",
+      "year": null,
+      "abstract": ""
+    },
+    {
+      "title": "Dynamical and statistical behavior of discrete combustion waves: A theoretical and numerical study",
+      "url": "https://www.zotero.org/users/22836776/items/J5AYHJ3J",
+      "authors": "",
+      "year": null,
+      "abstract": ""
+    },
+    {
+      "title": "Simulation of Gasless Combustion of Mechanically Activated Solid Powder Mixtures",
+      "url": "https://www.zotero.org/users/22836776/items/KK89KVCJ",
+      "authors": "",
+      "year": null,
+      "abstract": ""
+    },
+    {
+      "title": "One-Dimensional Discrete Combustion Waves in Periodical and Random Systems",
+      "url": "https://www.zotero.org/users/22836776/items/NAP8825Y",
+      "authors": "",
+      "year": null,
+      "abstract": ""
+    },
+    {
+      "title": "Dynamical and statistical properties of high-temperature self-propagating fronts: An experimental study",
+      "url": "https://www.zotero.org/users/22836776/items/7JS6NJ3T",
+      "authors": "",
+      "year": null,
+      "abstract": ""
+    },
+    {
+      "title": "Discrete reaction waves: Gasless combustion of solid powder mixtures",
+      "url": "https://www.zotero.org/users/22836776/items/ANS9WP2I",
+      "authors": "",
+      "year": null,
+      "abstract": ""
+    }
+  ]
+}

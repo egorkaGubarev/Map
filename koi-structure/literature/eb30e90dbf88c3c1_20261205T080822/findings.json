@@ -1,0 +1,147 @@
+{
+  "question": "Is there experimental evidence for dynamic quenching?",
+  "worker_count": 3,
+  "paper_count": 6,
+  "findings": [
+    {
+      "worker_id": "w03",
+      "paper_title": "Dynamical and statistical properties of high-temperature self-propagating fronts: An experimental study",
+      "paper_url": "https://www.zotero.org/users/22836776/items/7JS6NJ3T",
+      "doi": "https://doi.org/10.1103/PhysRevE.79.026214",
+      "authors": "A. S. Rogachev, F. Baras",
+      "year": 2009,
+      "answer": "Yes, in part. This direct experimental study finds a composition range outside which no thermal front propagates, while inside it two unsteady front regimes occur alongside steady combustion, and relay-race behavior becomes more pronounced close to the combustion limit. This supports loss of steady propagation at a limit and intermittent near-limit dynamics, though the abstract does not report repeated extinction-and-reignition events.",
+      "solution_summary": "Image-processing analysis of high-temperature self-propagating fronts in Ti+xSi powder compacts, varying the molar ratio x (and hence combustion temperature) as a bifurcation parameter, with structural and statistical characterization of front dynamics near instabilities.",
+      "quotes": [
+        {
+          "text": "Outside the range x=[0.3,1.5], no thermal front is propagating while inside, three regimes are observed: steady-state combustion which is characterized by a flat front propagating at constant velocity and two unsteady regimes.",
+          "why": "Directly establishes a propagation limit (no front outside the composition range) and the existence of unsteady regimes inside it."
+        },
+        {
+          "text": "The associated dynamical behavior is a relay-race mechanism which becomes more pronounced close to the combustion limit.",
+          "why": "Shows intermittent, cell-by-cell front advance that intensifies as the propagation limit is approached."
+        },
+        {
+          "text": "In the titanium-rich mixture, the position of the front oscillates and hot spots propagate along the external border of the sample.",
+          "why": "Direct experimental observation of non-steady, oscillatory front motion rather than constant-velocity self-sustained propagation."
+        }
+      ]
+    },
+    {
+      "worker_id": "w03",
+      "paper_title": "Discrete reaction waves: Gasless combustion of solid powder mixtures",
+      "paper_url": "https://www.zotero.org/users/22836776/items/ANS9WP2I",
+      "doi": "https://doi.org/10.1016/j.pecs.2007.09.002",
+      "authors": "A. S. Mukasyan, A. S. Rogachev",
+      "year": 2008,
+      "answer": "Review-level evidence supports it: the review reports measured velocity distributions whose most probable velocity approaches zero, so the front is momentarily stationary and 'hesitates', and it identifies a combustion limit beyond which propagation is impossible. This indicates intermittent front advance and extinction at a limit, but as synthesis of prior experiments rather than a new direct observation.",
+      "solution_summary": "Critical review of experimental and theoretical work on discrete combustion waves, comparing measured combustion-velocity distributions, the two-stage relay-race mechanism, and the discrete-wave combustion limit with theoretical models.",
+      "quotes": [
+        {
+          "text": "It is important that the most prevalent velocity (UI max) approaches zero, i.e. the combustion front is momentarily stationary. It means that most of the time the reaction front hesitates!",
+          "why": "Reports experimental velocity statistics in which the front repeatedly stalls, i.e. propagation is intermittent rather than continuous."
+        },
+        {
+          "text": "This concept affirms that the process of reaction front propagation possesses a jump-hesitation (discrete) character and involves two stages: (a) rapid burning (tb ~ 10-4 s) of the specific local area (so-called elemental reaction cells), and (b) a relatively long (tind ~ 10-2 s) ignition delay stage during which the next reaction cell is preheated.",
+          "why": "Defines the alternating rapid-burn and delay stages that constitute intermittent, relay-race front propagation."
+        },
+        {
+          "text": "Another feature, which is illustrated in Fig. 20, is a combustion limit for discrete reaction waves. Propagation of the reaction becomes unstable when Win approaches 0.56, and combustion is not possible for Win > 0.6.",
+          "why": "Establishes a limit beyond which self-sustained propagation fails, the extinction boundary relevant to dynamic quenching."
+        }
+      ]
+    },
+    {
+      "worker_id": "w01",
+      "paper_title": "Dynamical and statistical behavior of discrete combustion waves: A theoretical and numerical study",
+      "paper_url": "https://www.zotero.org/users/22836776/items/45BECQPZ",
+      "doi": "https://doi.org/10.1103/PhysRevE.87.042804",
+      "authors": "Naine Tarun Bharath, Sergey A. Rashkovskiy, Surya P. Tewari, Manoj Kumar Gundawar",
+      "year": 2013,
+      "answer": "No direct experimental evidence for dynamic quenching (operationally, dynamic/intermittent loss of self-sustained front propagation or extinction near a propagation limit) is reported in the supplied abstract. The abstract describes a theoretical and numerical study and mentions analysis of experimental data in view of the developed model, but it does not report observations of quenching or extinction.",
+      "solution_summary": "Theoretical and numerical study of combustion waves in a discrete one-dimensional disordered system with gamma-distributed reaction-cell spacing; model results are compared against experimental data on gasless/thermite systems.",
+      "quotes": [
+        {
+          "text": "We present a detailed theoretical and numerical study of combustion waves in a discrete one-dimensional disordered system.",
+          "why": "Shows the paper's reported contribution is theoretical and numerical, not experimental evidence of quenching."
+        },
+        {
+          "text": "An analysis of experimental data on gasless combustion of (Ti + xSi) systems and a wide range of thermite systems was performed in view of the developed model.",
+          "why": "Indicates experimental data were analyzed in view of the model, but the abstract does not describe experimental observation of dynamic quenching/extinction."
+        },
+        {
+          "text": "The model allows for reproducing theoretically the experimental data on combustion of pyrotechnic mixtures.",
+          "why": "Confirms the experimental data are used for theoretical reproduction/comparison rather than as reported evidence of dynamic quenching."
+        }
+      ]
+    },
+    {
+      "worker_id": "w01",
+      "paper_title": "Dynamical and statistical behavior of discrete combustion waves: A theoretical and numerical study",
+      "paper_url": "https://www.zotero.org/users/22836776/items/J5AYHJ3J",
+      "doi": "https://doi.org/10.1103/PhysRevE.87.042804",
+      "authors": "Naine Tarun Bharath, Sergey A. Rashkovskiy, Surya P. Tewari, Manoj Kumar Gundawar",
+      "year": 2013,
+      "answer": "No direct experimental evidence for dynamic quenching (operationally, dynamic/intermittent loss of self-sustained front propagation or extinction near a propagation limit) is reported in the supplied abstract. The abstract describes a theoretical and numerical study and mentions analysis of experimental data in view of the developed model, but it does not report observations of quenching or extinction.",
+      "solution_summary": "Theoretical and numerical study of combustion waves in a discrete one-dimensional disordered system with gamma-distributed reaction-cell spacing; model results are compared against experimental data on gasless/thermite systems.",
+      "quotes": [
+        {
+          "text": "We present a detailed theoretical and numerical study of combustion waves in a discrete one-dimensional disordered system.",
+          "why": "Shows the paper's reported contribution is theoretical and numerical, not experimental evidence of quenching."
+        },
+        {
+          "text": "An analysis of experimental data on gasless combustion of (Ti + xSi) systems and a wide range of thermite systems was performed in view of the developed model.",
+          "why": "Indicates experimental data were analyzed in view of the model, but the abstract does not describe experimental observation of dynamic quenching/extinction."
+        },
+        {
+          "text": "The model allows for reproducing theoretically the experimental data on combustion of pyrotechnic mixtures.",
+          "why": "Confirms the experimental data are used for theoretical reproduction/comparison rather than as reported evidence of dynamic quenching."
+        }
+      ]
+    },
+    {
+      "worker_id": "w02",
+      "paper_title": "One-Dimensional Discrete Combustion Waves in Periodical and Random Systems",
+      "paper_url": "https://www.zotero.org/users/22836776/items/NAP8825Y",
+      "doi": "https://doi.org/10.1080/00102200903544263",
+      "authors": "Sergey A. Rashkovskiy, G. Manoj Kumar, Surya P. Tewari",
+      "year": 2010,
+      "answer": "No experimental evidence for dynamic quenching is reported in this abstract. The study is theoretical/numerical and reports loss of stability of a stationary combustion mode into oscillatory modes (period-doubling), not extinction/intermittent loss of self-sustained front propagation; modeling results are compared with experimental data, but the abstract provides no experimental evidence of dynamic quenching.",
+      "solution_summary": "Theoretical/numerical model of 1D discrete burn-wave propagation along point heat sources in periodical and disordered systems, analyzing burn-rate dependence on temperature and stability transitions to oscillatory modes.",
+      "quotes": [
+        {
+          "text": "The authors consider propagation of burn wave along a one-dimensional system of point heat sources connected by inert heat-conducting elements for periodical and disordered systems.",
+          "why": "Shows the study is a model-based analysis of burn-wave propagation, not an experimental quenching observation."
+        },
+        {
+          "text": "It is shown that under certain conditions a steady-state combustion mode in periodical systems becomes unstable and it is replaced by oscillatory modes, which consistently lose stability in the form of doubling period bifurcations.",
+          "why": "Reports dynamic instability/oscillatory transitions in the model, but not extinction or intermittent loss of self-sustained front propagation (dynamic quenching)."
+        },
+        {
+          "text": "Results of modeling are compared with experimental data on thermite systems.",
+          "why": "Indicates comparison to experimental data, but the evidence described is modeling-based and the abstract does not claim experimental observation of dynamic quenching."
+        }
+      ]
+    },
+    {
+      "worker_id": "w02",
+      "paper_title": "Simulation of Gasless Combustion of Mechanically Activated Solid Powder Mixtures",
+      "paper_url": "https://www.zotero.org/users/22836776/items/KK89KVCJ",
+      "doi": "https://doi.org/10.4028/www.scientific.net/ast.63.213",
+      "authors": "Sergey A. Rashkovskiy",
+      "year": 2010,
+      "answer": "No experimental evidence for dynamic quenching is reported in this abstract. The paper describes a 3D numerical simulation method for gasless combustion and notes comparison of simulation results with experimental data, but it provides simulation/model evidence only and does not report dynamic/intermittent loss of self-sustained front propagation or extinction near a propagation limit.",
+      "solution_summary": "Direct 3D numerical simulation of mechanically activated gasless solid powder mixtures, including structure generation, thermal-conductivity calculation, and particle-level ignition/combustion with heat exchange; results are compared with experimental recordings.",
+      "quotes": [
+        {
+          "text": "The direct 3D method of numerical simulation of gasless combustion of mechanically activated solid powder mixtures is developed.",
+          "why": "Establishes that the work is a numerical simulation method, not an experimental study."
+        },
+        {
+          "text": "The results of numerical simulations are represented dynamically and compared with the experimental data, obtained by high-speed digital recording of mechanically activated SHS systems combustion.",
+          "why": "Shows simulations were compared with experimental data, but the abstract reports no experimental observation of dynamic quenching/extinction."
+        }
+      ]
+    }
+  ]
+}

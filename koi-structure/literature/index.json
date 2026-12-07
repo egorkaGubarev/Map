@@ -1,0 +1,15 @@
+[
+  {
+    "run_id": "eb30e90dbf88c3c1_20261205T080822",
+    "query_hash": "eb30e90dbf88c3c1",
+    "question": "Is there experimental evidence for dynamic quenching?",
+    "created_at": "2026-12-05T08:08:22Z",
+    "completed_at": "2026-12-05T08:23:00Z",
+    "count": 6,
+    "status": "completed",
+    "cluster_backend": "multi_agent",
+    "rw_critic_score": 90,
+    "path": "literature/eb30e90dbf88c3c1_20261205T080822",
+    "report_markdown": "literature/eb30e90dbf88c3c1_20261205T080822/report.md"
+  }
+]

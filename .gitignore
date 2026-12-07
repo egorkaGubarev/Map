@@ -221,6 +221,5 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
-koi-structure/
 .koi-sync-worktree/
 .koi-sync-bootstrap/

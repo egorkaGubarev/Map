@@ -1,0 +1,45 @@
+{
+  "worker_id": "w01",
+  "findings": [
+    {
+      "paper_title": "Dynamical and statistical behavior of discrete combustion waves: A theoretical and numerical study",
+      "paper_url": "https://www.zotero.org/users/22836776/items/45BECQPZ",
+      "answer": "No direct experimental evidence for dynamic quenching (operationally, dynamic/intermittent loss of self-sustained front propagation or extinction near a propagation limit) is reported in the supplied abstract. The abstract describes a theoretical and numerical study and mentions analysis of experimental data in view of the developed model, but it does not report observations of quenching or extinction.",
+      "solution_summary": "Theoretical and numerical study of combustion waves in a discrete one-dimensional disordered system with gamma-distributed reaction-cell spacing; model results are compared against experimental data on gasless/thermite systems.",
+      "quotes": [
+        {
+          "text": "We present a detailed theoretical and numerical study of combustion waves in a discrete one-dimensional disordered system.",
+          "why": "Shows the paper's reported contribution is theoretical and numerical, not experimental evidence of quenching."
+        },
+        {
+          "text": "An analysis of experimental data on gasless combustion of (Ti + xSi) systems and a wide range of thermite systems was performed in view of the developed model.",
+          "why": "Indicates experimental data were analyzed in view of the model, but the abstract does not describe experimental observation of dynamic quenching/extinction."
+        },
+        {
+          "text": "The model allows for reproducing theoretically the experimental data on combustion of pyrotechnic mixtures.",
+          "why": "Confirms the experimental data are used for theoretical reproduction/comparison rather than as reported evidence of dynamic quenching."
+        }
+      ]
+    },
+    {
+      "paper_title": "Dynamical and statistical behavior of discrete combustion waves: A theoretical and numerical study",
+      "paper_url": "https://www.zotero.org/users/22836776/items/J5AYHJ3J",
+      "answer": "No direct experimental evidence for dynamic quenching (operationally, dynamic/intermittent loss of self-sustained front propagation or extinction near a propagation limit) is reported in the supplied abstract. The abstract describes a theoretical and numerical study and mentions analysis of experimental data in view of the developed model, but it does not report observations of quenching or extinction.",
+      "solution_summary": "Theoretical and numerical study of combustion waves in a discrete one-dimensional disordered system with gamma-distributed reaction-cell spacing; model results are compared against experimental data on gasless/thermite systems.",
+      "quotes": [
+        {
+          "text": "We present a detailed theoretical and numerical study of combustion waves in a discrete one-dimensional disordered system.",
+          "why": "Shows the paper's reported contribution is theoretical and numerical, not experimental evidence of quenching."
+        },
+        {
+          "text": "An analysis of experimental data on gasless combustion of (Ti + xSi) systems and a wide range of thermite systems was performed in view of the developed model.",
+          "why": "Indicates experimental data were analyzed in view of the model, but the abstract does not describe experimental observation of dynamic quenching/extinction."
+        },
+        {
+          "text": "The model allows for reproducing theoretically the experimental data on combustion of pyrotechnic mixtures.",
+          "why": "Confirms the experimental data are used for theoretical reproduction/comparison rather than as reported evidence of dynamic quenching."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "method": "Phase C cross-exchange, undirected aggregation. The two identical Zotero records of Bharath et al. (2013) are treated as one work when counting votes.",
+  "edges": [
+    {
+      "a": "Dynamical and statistical behavior of discrete combustion waves: A theoretical and numerical study",
+      "b": "One-Dimensional Discrete Combustion Waves in Periodical and Random Systems",
+      "similar_votes": 3,
+      "dissimilar_votes": 0,
+      "mean_confidence": 0.92,
+      "rationales": [
+        "w01: both model a 1D discrete wave along point cells in periodic/disordered systems with relay-race propagation and comparison to thermite experiments.",
+        "w02: shared 1D discrete disordered cell chain, stability loss into oscillatory modes, comparison to thermite data.",
+        "w03: the review-class finding for the discrete-wave mechanism matches this 1D discrete formulation."
+      ]
+    },
+    {
+      "a": "Dynamical and statistical behavior of discrete combustion waves: A theoretical and numerical study",
+      "b": "Dynamical and statistical properties of high-temperature self-propagating fronts: An experimental study",
+      "similar_votes": 2,
+      "dissimilar_votes": 0,
+      "mean_confidence": 0.74,
+      "rationales": [
+        "w01: the model analyzes (Ti + xSi) data and relay-race propagation; the experiment observes relay-race and a no-propagation limit in Ti+xSi.",
+        "w02: model oscillatory/period-doubling dynamics near the limit corresponds to observed relay-race/hot-spot motion near the limit."
+      ]
+    },
+    {
+      "a": "Dynamical and statistical behavior of discrete combustion waves: A theoretical and numerical study",
+      "b": "Discrete reaction waves: Gasless combustion of solid powder mixtures",
+      "similar_votes": 2,
+      "dissimilar_votes": 0,
+      "mean_confidence": 0.9,
+      "rationales": [
+        "w01: shared relay-race discrete mechanism and combustion limit; the model reproduces Ti+xSi and thermite data reviewed in the review.",
+        "w03: both define discrete relay-race propagation in heterogeneous powder media."
+      ]
+    },
+    {
+      "a": "Dynamical and statistical behavior of discrete combustion waves: A theoretical and numerical study",
+      "b": "Simulation of Gasless Combustion of Mechanically Activated Solid Powder Mixtures",
+      "similar_votes": 1,
+      "dissimilar_votes": 1,
+      "mean_confidence": 0.855,
+      "rationales": [
+        "w02: both are discrete combustion-wave models for gasless powder systems, but 1D cell chain vs 3D particle-resolved simulation.",
+        "w01 disagrees: the 3D particle-level mixture-structure simulation does not share the 1D discrete relay-race/stability mechanism. Treated as a weak/borderline edge."
+      ]
+    },
+    {
+      "a": "One-Dimensional Discrete Combustion Waves in Periodical and Random Systems",
+      "b": "Dynamical and statistical properties of high-temperature self-propagating fronts: An experimental study",
+      "similar_votes": 1,
+      "dissimilar_votes": 0,
+      "mean_confidence": 0.74,
+      "rationales": [
+        "w02: 1D discrete model with instability into oscillatory modes matches observed relay-race and oscillatory front motion near the combustion limit."
+      ]
+    },
+    {
+      "a": "One-Dimensional Discrete Combustion Waves in Periodical and Random Systems",
+      "b": "Discrete reaction waves: Gasless combustion of solid powder mixtures",
+      "similar_votes": 2,
+      "dissimilar_votes": 0,
+      "mean_confidence": 0.865,
+      "rationales": [
+        "w02: discrete burn-wave mechanism and combustion-limit instability family reviewed in the review.",
+        "w03: the discrete-wave formulation is the shared concrete mechanism."
+      ]
+    },
+    {
+      "a": "Simulation of Gasless Combustion of Mechanically Activated Solid Powder Mixtures",
+      "b": "Discrete reaction waves: Gasless combustion of solid powder mixtures",
+      "similar_votes": 0,
+      "dissimilar_votes": 1,
+      "mean_confidence": 0.62,
+      "rationales": [
+        "w03: the 3D microstructure-resolved simulation shares only the broad subject of gasless powder combustion, not a concrete solution mechanism with the experimental/review papers."
+      ]
+    }
+  ]
+}

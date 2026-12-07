@@ -1,0 +1,41 @@
+{
+  "worker_id": "w02",
+  "findings": [
+    {
+      "paper_title": "Simulation of Gasless Combustion of Mechanically Activated Solid Powder Mixtures",
+      "paper_url": "https://www.zotero.org/users/22836776/items/KK89KVCJ",
+      "answer": "No experimental evidence for dynamic quenching is reported in this abstract. The paper describes a 3D numerical simulation method for gasless combustion and notes comparison of simulation results with experimental data, but it provides simulation/model evidence only and does not report dynamic/intermittent loss of self-sustained front propagation or extinction near a propagation limit.",
+      "solution_summary": "Direct 3D numerical simulation of mechanically activated gasless solid powder mixtures, including structure generation, thermal-conductivity calculation, and particle-level ignition/combustion with heat exchange; results are compared with experimental recordings.",
+      "quotes": [
+        {
+          "text": "The direct 3D method of numerical simulation of gasless combustion of mechanically activated solid powder mixtures is developed.",
+          "why": "Establishes that the work is a numerical simulation method, not an experimental study."
+        },
+        {
+          "text": "The results of numerical simulations are represented dynamically and compared with the experimental data, obtained by high-speed digital recording of mechanically activated SHS systems combustion.",
+          "why": "Shows simulations were compared with experimental data, but the abstract reports no experimental observation of dynamic quenching/extinction."
+        }
+      ]
+    },
+    {
+      "paper_title": "One-Dimensional Discrete Combustion Waves in Periodical and Random Systems",
+      "paper_url": "https://www.zotero.org/users/22836776/items/NAP8825Y",
+      "answer": "No experimental evidence for dynamic quenching is reported in this abstract. The study is theoretical/numerical and reports loss of stability of a stationary combustion mode into oscillatory modes (period-doubling), not extinction/intermittent loss of self-sustained front propagation; modeling results are compared with experimental data, but the abstract provides no experimental evidence of dynamic quenching.",
+      "solution_summary": "Theoretical/numerical model of 1D discrete burn-wave propagation along point heat sources in periodical and disordered systems, analyzing burn-rate dependence on temperature and stability transitions to oscillatory modes.",
+      "quotes": [
+        {
+          "text": "The authors consider propagation of burn wave along a one-dimensional system of point heat sources connected by inert heat-conducting elements for periodical and disordered systems.",
+          "why": "Shows the study is a model-based analysis of burn-wave propagation, not an experimental quenching observation."
+        },
+        {
+          "text": "It is shown that under certain conditions a steady-state combustion mode in periodical systems becomes unstable and it is replaced by oscillatory modes, which consistently lose stability in the form of doubling period bifurcations.",
+          "why": "Reports dynamic instability/oscillatory transitions in the model, but not extinction or intermittent loss of self-sustained front propagation (dynamic quenching)."
+        },
+        {
+          "text": "Results of modeling are compared with experimental data on thermite systems.",
+          "why": "Indicates comparison to experimental data, but the evidence described is modeling-based and the abstract does not claim experimental observation of dynamic quenching."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+﻿{
+  "worker_id": "w01",
+  "judgments": [
+    {
+      "their_paper_title": "Simulation of Gasless Combustion of Mechanically Activated Solid Powder Mixtures",
+      "my_paper_title": "Dynamical and statistical behavior of discrete combustion waves: A theoretical and numerical study",
+      "similar": false,
+      "confidence": 0.78,
+      "rationale": "Both concern gasless combustion of solid powder mixtures and use numerical simulation, but the solution mechanisms differ. My paper (Bharath et al., 2013) uses a 1D discrete disordered point-cell model with gamma-distributed spacing and relay-race thermal-wave propagation. The foreign paper uses a direct 3D particle-level simulation with mixture-structure generation, thermal-conductivity calculation, and particle ignition/heat exchange for mechanically activated mixtures; it does not share the discrete 1D relay-race/stability mechanism."
+    },
+    {
+      "their_paper_title": "One-Dimensional Discrete Combustion Waves in Periodical and Random Systems",
+      "my_paper_title": "Dynamical and statistical behavior of discrete combustion waves: A theoretical and numerical study",
+      "similar": true,
+      "confidence": 0.93,
+      "rationale": "Shared concrete mechanism: both model combustion as a 1D discrete wave propagating along point heat sources/reaction cells in periodical or disordered/random systems connected by heat-conducting elements, with nonlinear thermal interaction producing discrete/relay-race propagation behavior. Both also compare model results with experimental data on thermite/gasless systems. (The foreign paper additionally analyzes period-doubling instability of the stationary mode, which is a related dynamical analysis on the same discrete-wave mechanism.)"
+    },
+    {
+      "their_paper_title": "Dynamical and statistical properties of high-temperature self-propagating fronts: An experimental study",
+      "my_paper_title": "Dynamical and statistical behavior of discrete combustion waves: A theoretical and numerical study",
+      "similar": true,
+      "confidence": 0.74,
+      "rationale": "Shared concrete mechanism/phenomenon: relay-race (discrete, cell-by-cell) front propagation in gasless/thermite-type systems, specifically involving Ti+xSi mixtures near propagation limits. My paper develops a theoretical/numerical discrete combustion-wave model with relay-race behavior and analyzes experimental data on gasless combustion of (Ti + xSi) systems and thermite systems; the foreign paper experimentally observes relay-race dynamics and a no-propagation limit in Ti+xSi compacts. The evidence type differs (modeling vs. direct experiment), but the solution/propagation mechanism is concretely aligned."
+    },
+    {
+      "their_paper_title": "Discrete reaction waves: Gasless combustion of solid powder mixtures",
+      "my_paper_title": "Dynamical and statistical behavior of discrete combustion waves: A theoretical and numerical study",
+      "similar": true,
+      "confidence": 0.9,
+      "rationale": "Shared concrete mechanism: discrete reaction/combustion waves in heterogeneous solid powder mixtures governed by a relay-race process (rapid local burning of a reaction cell followed by an ignition-delay/preheating stage), with propagation limits/hesitation behavior. My paper provides a theoretical/numerical 1D discrete disordered-system model reproducing such relay-race discrete combustion and compares it to Ti+xSi and thermite experimental data; the foreign review synthesizes experimental/theoretical evidence for the same discrete relay-race mechanism and its combustion limit."
+    }
+  ]
+}

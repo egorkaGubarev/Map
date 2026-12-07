@@ -1,0 +1,76 @@
+{
+  "question": "Is there experimental evidence for dynamic quenching?",
+  "rounds": [
+    {
+      "round": 1,
+      "draft_file": "related_work.draft.md",
+      "answers_question": true,
+      "score": 78,
+      "summary": "The draft gives a qualified, mostly on-point answer: experiments in [1,2] show intermittency and a propagation limit, while [3-6] are models/simulations that explain but do not experimentally confirm dynamic quenching. However, it blurs the status of [6], does not explicitly state that no selected paper uses the term \"dynamic quenching,\" and leaves the key term-to-observation mapping implicit, which weakens the directness of the answer.",
+      "gaps": [
+        "Does not explicitly state that none of the selected papers uses the phrase \"dynamic quenching\"; the answer should make this absence clear and define the interpretation used (dynamic/intermittent loss of self-sustained propagation near a propagation limit).",
+        "Does not clearly separate experimental evidence from review/reporting: [1] is a review that generalizes experimental records, while [2] is the primary experiment; the opening 'Only two...' conflates evidence source type.",
+        "Mischaracterizes [6]: context identifies it as a 3D simulation, but the draft frames it as contrasting evidence linked to 'high-speed digital recordings' without clearly labeling it as simulation, risking the impression of additional experimental confirmation.",
+        "The final answer is qualified but does not specify what direct experimental evidence would look like beyond 'controlled, time-resolved experiment' (e.g., an observed quenching event causally attributed to front-dynamics instability, with measured quenching rate/condition)."
+      ],
+      "comments": [
+        {
+          "severity": "Only two of the selected works supply experimental evidence, and they place it at the level of front dynamics rather than at the level of a named \"dynamic quenching\" regime.",
+          "issue": "The opening answers indirectly and over-compresses source types. It also introduces 'dynamic quenching' in quotes without stating that the term is absent from the corpus and what operational meaning is being used.",
+          "fix": "Open with a direct answer: 'There is partial experimental evidence for the phenomenon interpreted as dynamic quenching (dynamic/intermittent loss of self-sustained propagation near a propagation limit), but no selected paper names or directly measures \"dynamic quenching.\" The primary experimental evidence comes from [2], with [1] providing review-level synthesis of that record.'"
+        },
+        {
+          "severity": "In contrast to both, [6] resolves the three-dimensional microstructure of mechanically activated powder mixtures and compares particle-level ignition and combustion with high-speed digital recordings, linking the discrete mechanism to a specific experimental system rather than to a generic one-dimensional chain.",
+          "issue": "This blurs [6]'s status. Per context, [6] is a 3D simulation; comparison with high-speed recordings does not make it experimental evidence of dynamic quenching.",
+          "fix": "Rephrase to label it explicitly as a 3D simulation: 'In contrast, [6] is a 3D simulation that resolves microstructure and compares simulated particle-level ignition/combustion with high-speed digital recordings, tying the discrete mechanism to a specific system but still not providing experimental observation of a quenching event.'"
+        },
+        {
+          "severity": "Taken together, the corpus supports a qualified yes: experiments show the dynamic intermittency and propagation limit that a dynamic-quenching interpretation requires, while a controlled, time-resolved experiment that demonstrates quenching caused by front dynamics remains absent.",
+          "issue": "The conclusion is reasonable but slightly vague about the evidentiary gap and could be read as stronger than warranted because the term-mapping was never made explicit.",
+          "fix": "Tie the conclusion to the defined interpretation: 'Taken together, the corpus supports a qualified yes for intermittency/extinction near a propagation limit (the closest match to \"dynamic quenching\"), but no controlled, time-resolved experiment in this selection demonstrates a quenching event caused by front dynamics or measures a quenching rate.'"
+        }
+      ],
+      "pass": false
+    },
+    {
+      "round": 2,
+      "draft_file": "related_work.round2.md",
+      "revised_from_round": 1,
+      "answers_question": true,
+      "score": 90,
+      "summary": "The revised text directly answers the research question with a qualified conclusion: there is partial experimental evidence for intermittency/extinction near a propagation limit (the text's defined interpretation of 'dynamic quenching'), but no selected paper uses the term or provides direct, controlled evidence of a quenching event caused by front dynamics. All four previous-round comments are addressed: the interpretation is defined and the absence of the term is stated; [2] is presented as primary experiment and [1] as review-level synthesis; [6] is explicitly labeled a simulation; and the conclusion is tied to the defined interpretation while specifying the missing direct evidence.",
+      "gaps": [
+        "Coverage is not assessed: the text does not state whether relevant experimental papers on dynamic quenching may be missing from this selection (it only scopes claims to 'selected paper(s)')."
+      ],
+      "comments": [
+        {
+          "severity": "minor",
+          "issue": "\"no selected paper names or directly measures \\\"dynamic quenching\\\"\" has awkward grammar.",
+          "fix": "Rephrase to \"no selected paper uses the term or directly measures \\\"dynamic quenching\\\"\"."
+        },
+        {
+          "severity": "minor",
+          "issue": "Encoding artifacts appear in the text (\"—\", \"–\"), which reduce readability.",
+          "fix": "Replace with standard em/en dashes."
+        },
+        {
+          "severity": "note",
+          "issue": "No cluster-split style detected; [3–5] are grouped appropriately and [3]/[4] are correctly identified as two records of the same study.",
+          "fix": "No change needed."
+        }
+      ],
+      "pass": true
+    }
+  ],
+  "final_score": 90,
+  "final_pass": true,
+  "final_file": "related_work.md",
+  "revision_notes": [
+    "Round 1 comment on the opening: final text defines the operational interpretation and states that no selected paper uses the term.",
+    "Round 1 comment on source types: final text names [2] as primary experimental evidence and [1] as review-level synthesis.",
+    "Round 1 comment on [6]: final text labels [6] explicitly as a three-dimensional simulation and denies it provides experimental observation of a quenching event.",
+    "Round 1 comment on the conclusion: final text ties the qualified yes to the defined interpretation and specifies the missing controlled, time-resolved quenching measurement.",
+    "Round 2 minor grammar comment: final text uses 'uses the term or directly measures'.",
+    "Round 2 coverage gap is acknowledged by scoping the claim to 'this selection' and is not blocking because the staged corpus is the defined evidence base."
+  ]
+}

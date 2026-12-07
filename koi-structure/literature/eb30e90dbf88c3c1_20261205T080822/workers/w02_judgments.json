@@ -1,0 +1,33 @@
+﻿{
+  "worker_id": "w02",
+  "judgments": [
+    {
+      "their_paper_title": "Dynamical and statistical behavior of discrete combustion waves: A theoretical and numerical study",
+      "my_paper_title": "One-Dimensional Discrete Combustion Waves in Periodical and Random Systems",
+      "similar": true,
+      "confidence": 0.93,
+      "rationale": "Shared concrete solution mechanism: both are theoretical/numerical 1D discrete combustion-wave models in disordered/random systems (point/cell-based heat sources with spacing/structure effects) and both compare model behavior to experimental gasless/thermite systems. This matches the discrete/relay-race/discrete-wave modeling mechanism rather than only a shared topic."
+    },
+    {
+      "their_paper_title": "Dynamical and statistical behavior of discrete combustion waves: A theoretical and numerical study",
+      "my_paper_title": "One-Dimensional Discrete Combustion Waves in Periodical and Random Systems",
+      "similar": true,
+      "confidence": 0.93,
+      "rationale": "Although this is a different Zotero item, the finding describes the same paper/mechanism as the previous entry: a theoretical/numerical 1D discrete disordered combustion-wave model compared with gasless/thermite experiments. It shares the same concrete discrete 1D wave-modeling mechanism as my p04."
+    },
+    {
+      "their_paper_title": "Dynamical and statistical properties of high-temperature self-propagating fronts: An experimental study",
+      "my_paper_title": "One-Dimensional Discrete Combustion Waves in Periodical and Random Systems",
+      "similar": true,
+      "confidence": 0.74,
+      "rationale": "Shared concrete mechanism is the discrete/relay-race front propagation and near-limit unsteady/oscillatory dynamics in Ti-Si/thermite-type systems. My p04 models 1D discrete burn waves and stability loss into oscillatory modes (period doubling), while this experimental paper observes relay-race behavior and oscillatory/hot-spot front motion near the combustion limit; the evidence type differs (model vs experiment) but the mechanism overlap is concrete."
+    },
+    {
+      "their_paper_title": "Discrete reaction waves: Gasless combustion of solid powder mixtures",
+      "my_paper_title": "One-Dimensional Discrete Combustion Waves in Periodical and Random Systems",
+      "similar": true,
+      "confidence": 0.86,
+      "rationale": "Shared concrete mechanism: discrete/relay-race combustion-wave propagation with hesitation/ignition-delay stages and a combustion-limit/instability context in gasless/thermite systems. My p04 is a 1D discrete burn-wave model (periodical/random systems) whose stability/oscillatory-mode analysis addresses the same discrete-wave mechanism family synthesized by this review."
+    }
+  ]
+}
