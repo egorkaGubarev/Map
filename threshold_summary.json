@@ -1,0 +1,27 @@
+{
+  "n_crit": 8.941070962239879,
+  "n_star_plus": 8.941,
+  "n_star_minus": 8.941,
+  "n_star_consistent": true,
+  "relative_deviation_percent": 0.000793665995692276,
+  "in_closed_interval_8_89_8_99": true,
+  "quench_temp": 0.6772195525355837,
+  "speed_rows": [
+    [
+      "8.5000",
+      "0.9506691104",
+      "0.9506691129",
+      "2.576118869e-07",
+      "да"
+    ],
+    [
+      "8.8000",
+      "0.9842221391",
+      "0.9842221404",
+      "1.376543496e-07",
+      "да"
+    ]
+  ],
+  "control_iterations": 100000,
+  "control_transient": 20000
+}
